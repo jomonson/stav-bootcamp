@@ -220,7 +220,7 @@ export function getFieldOffsetY(
   showComments = true,
 ) {
   let total = 0;
-  const limit = Math.min(fieldIndex + 1, fields.length);
+  const limit = Math.min(fieldIndex, fields.length);
   for (let i = 0; i < limit; i++) {
     total += getFieldHeight(fields[i], containerWidth, showComments);
   }
