@@ -46,6 +46,7 @@ export const Tab = {
   NOTES: "4",
   TYPES: "5",
   ENUMS: "6",
+  STATS: "7",
 };
 
 export const ObjectType = {

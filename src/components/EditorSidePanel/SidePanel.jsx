@@ -22,6 +22,7 @@ import NotesTab from "./NotesTab/NotesTab";
 import TablesTab from "./TablesTab/TablesTab";
 import { databases } from "../../data/databases";
 import EnumsTab from "./EnumsTab/EnumsTab";
+import StatsTab from "./StatsTab/StatsTab";
 import { isRtl } from "../../i18n/utils/rtl";
 import i18n from "../../i18n/i18n";
 import DBMLEditor from "./DBMLEditor";
@@ -76,6 +77,12 @@ export default function SidePanel({ width, resize, setResize }) {
         component: <EnumsTab />,
       });
     }
+
+    tabs.push({
+      tab: t("stats"),
+      itemKey: Tab.STATS,
+      component: <StatsTab />,
+    });
 
     return isRtl(i18n.language) ? tabs.reverse() : tabs;
   }, [
